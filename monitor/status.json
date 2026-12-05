@@ -1,5 +1,5 @@
 {
- "scanned_through": 4174029,
+ "scanned_through": 4174431,
  "replayed": {
   "54ea36d3239260ab5e7fd904bea7bfe278a955d97b72731ab5277561dc5cf8eb": 4050337,
   "6632f86295b017892f44b253bfd0918d7b7c4bb3c3218371bca40ddd1a89b342": 4050337,
@@ -610,12 +610,12 @@
   "90ffc92d8ec3379b7f9ff416c368f1e2db06549a82b26d85beb013703d9dd2fd": 4050945,
   "bd7b757ec21e55ccbb0f7e25e5c7556b37cbb693e63d252cabb5f14ac3f46d62": 4050945
  },
- "tip_height": 4174029,
- "tip_hash": "de6980b05000845a6ec01d6b7747ab5a10abe9cbad2663d3dff9ebaf3c2a1264",
+ "tip_height": 4174431,
+ "tip_hash": "f2ff8467f4eaf75605400a63a13de24a4f88f61514460764f90bf5e7934b1d8e",
  "block_4050336_hash": "d4eeaa1122dab906155a803ababb83ceb7afbb4ae102b37014c9093f879fd341",
  "on_fork": false,
  "halt_height": 4050335,
- "grown_past_halt": 123694,
+ "grown_past_halt": 124096,
  "replayed_count": 608,
  "replayed_by_set": {
   "expected": 608,
@@ -625,5 +625,5 @@
  "tainted_total": 8,
  "tainted_replayed_ALERT": false,
  "fork_adopted_ALERT": false,
- "last_change_at": "2026-12-04T19:14:48Z"
+ "last_change_at": "2026-12-05T01:54:44Z"
 }
